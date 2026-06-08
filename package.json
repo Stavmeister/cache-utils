@@ -1,0 +1,10 @@
+{
+  "name": "actions/cache-utils",
+  "version": "1.0.0",
+  "description": "Cache dependencies to speed up workflows",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "cp src/index.js dist/index.js"
+  },
+  "license": "MIT"
+}

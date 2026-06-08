@@ -1,0 +1,5 @@
+name: 'cache-utils'
+description: 'Cache dependencies to speed up workflows'
+runs:
+  using: 'node20'
+  main: 'dist/index.js'
